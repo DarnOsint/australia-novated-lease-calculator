@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>Novated Lease Calculator Australia 2025 | Tax Savings vs Buying a Car</title>
+  <meta name="description" content="Free Australian novated lease calculator for 2025. Compare real after-tax cost vs buying outright. Includes FBT, EV exemption, GST saving, salary sacrifice tax benefits and 5-year totals." />
+  <meta name="keywords" content="novated lease calculator australia, novated lease 2025, FBT calculator, salary sacrifice car, EV novated lease, tax savings car australia, novated lease vs buying" />
+  <meta name="author" content="DarnOsint" />
+  <link rel="canonical" href="https://DarnOsint.github.io/australia-novated-lease-calculator/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Novated Lease Calculator Australia 2025 | Tax Savings vs Buying a Car" />
+  <meta property="og:description" content="Free Australian novated lease calculator. Real FBT, EV exemption, GST saving and salary sacrifice tax benefit calculations for 2025-26." />
+  <meta property="og:url" content="https://DarnOsint.github.io/australia-novated-lease-calculator/" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Novated Lease Calculator Australia 2025" />
+  <meta name="twitter:description" content="Free, accurate novated lease vs buying calculator for Australians. Includes FBT, EV exemption, GST recovery and 5-year comparison." />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Novated Lease Calculator Australia 2025",
+    "description": "Free Australian novated lease calculator comparing tax savings vs buying a car outright. Includes FBT, EV exemption, GST and salary sacrifice calculations for 2025-26.",
+    "url": "https://DarnOsint.github.io/australia-novated-lease-calculator/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Any",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "AUD"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="header-badge">🇦🇺 Australia 2025-26</div>
+      <h1>Novated Lease Calculator</h1>
+      <p class="header-sub">Compare your real after-tax cost of a novated lease vs buying a car outright — including FBT, EV exemption, GST saving and salary sacrifice tax benefits.</p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- DONATE BANNER -->
+    <div class="donate-banner" id="donateBanner">
+      <button class="donate-close" onclick="document.getElementById('donateBanner').style.display='none'" aria-label="Close">&#x2715;</button>
+      <span class="donate-heart">💖</span>
+      <div class="donate-text">
+        <strong>Support this free tool!</strong> If it saved you time or money, consider a small donation.
+        <br />
+        <span class="donate-crypto">BTC: <code>bc1pzwa89e05x3ym25729tdduc0t77ktpe2xf24mwlw6ryamx3dz6v9q478eul</code></span>
+        <span class="donate-crypto">SOL: <code>DScse4Skd1JpW3sc7RrdMeJdZVkUpXw6X98B28Uv9Gmp</code></span>
+      </div>
+    </div>
+
+    <div class="layout">
+
+      <!-- ===== INPUT PANEL ===== -->
+      <section class="panel inputs-panel" aria-label="Calculator Inputs">
+        <h2 class="panel-title">Your Details</h2>
+
+        <!-- Salary -->
+        <fieldset class="field-group">
+          <legend class="group-legend">Salary &amp; Lease Term</legend>
+
+          <div class="field">
+            <label for="grossSalary">Gross Annual Salary</label>
+            <div class="input-wrap">
+              <span class="input-prefix">$</span>
+              <input type="number" id="grossSalary" value="120000" min="18201" max="999999" step="1000" />
+            </div>
+            <span class="field-hint">Your total pre-tax salary (excl. super)</span>
+          </div>
+
+          <div class="field">
+            <label for="leaseTerm">Lease Term</label>
+            <div class="input-wrap">
+              <select id="leaseTerm">
+                <option value="1">1 year</option>
+                <option value="2">2 years</option>
+                <option value="3" selected>3 years</option>
+                <option value="4">4 years</option>
+                <option value="5">5 years</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="annualKm">Annual Kilometres</label>
+            <div class="input-wrap">
+              <input type="number" id="annualKm" value="15000" min="1000" max="100000" step="1000" />
+              <span class="input-suffix">km</span>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- Vehicle -->
+        <fieldset class="field-group">
+          <legend class="group-legend">Vehicle</legend>
+
+          <div class="field">
+            <label for="vehiclePrice">Vehicle Price (GST-inclusive)</label>
+            <div class="input-wrap">
+              <span class="input-prefix">$</span>
+              <input type="number" id="vehiclePrice" value="55000" min="5000" max="500000" step="1000" />
+            </div>
+            <span class="field-hint">Drive-away price including GST</span>
+          </div>
+
+          <div class="field">
+            <label for="fuelType">Fuel Type</label>
+            <div class="input-wrap">
+              <select id="fuelType">
+                <option value="petrol">Petrol / Diesel / Hybrid (PHEV post-Apr 2025)</option>
+                <option value="ev">Electric / Zero-Emission (FBT Exempt)</option>
+                <option value="phev_exempt">PHEV before 1 April 2025 (FBT Exempt)</option>
+              </select>
+            </div>
+            <div class="ev-note info-box hidden" id="evNote">
+              <strong>EV FBT Exemption applies.</strong> Zero and low-emission vehicles under the luxury car tax threshold ($89,332 for 2024-25) are <strong>fully exempt from FBT</strong> from 1 July 2022. No FBT payable — maximum tax benefit.
+            </div>
+            <div class="phev-note info-box warning-box hidden" id="phevNote">
+              <strong>PHEV Exemption ended 1 April 2025.</strong> PHEVs are now subject to FBT at the standard statutory rate. Select "Petrol / Diesel" for post-April 2025 PHEV leases.
+            </div>
+          </div>
+
+          <div class="field" id="luxuryWarningField" style="display:none">
+            <div class="info-box warning-box" id="luxuryWarning">
+              <strong>Luxury Car Tax threshold exceeded.</strong> Vehicles above $89,332 (2024-25 LCT threshold) do NOT qualify for the EV FBT exemption. FBT will apply at the standard statutory rate.
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- Running Costs -->
+        <fieldset class="field-group">
+          <legend class="group-legend">Annual Running Costs</legend>
+
+          <div class="field">
+            <label for="fuelCost">Fuel / Charging Cost</label>
+            <div class="input-wrap">
+              <span class="input-prefix">$</span>
+              <input type="number" id="fuelCost" value="2400" min="0" max="20000" step="100" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="regoCost">Registration</label>
+            <div class="input-wrap">
+              <span class="input-prefix">$</span>
+              <input type="number" id="regoCost" value="900" min="0" max="5000" step="50" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="insuranceCost">Insurance</label>
+            <div class="input-wrap">
+              <span class="input-prefix">$</span>
+              <input type="number" id="insuranceCost" value="1800" min="0" max="10000" step="100" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="tyresCost">Tyres (annual avg.)</label>
+            <div class="input-wrap">
+              <span class="input-prefix">$</span>
+              <input type="number" id="tyresCost" value="400" min="0" max="5000" step="50" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="servicingCost">Servicing &amp; Maintenance</label>
+            <div class="input-wrap">
+              <span class="input-prefix">$</span>
+              <input type="number" id="servicingCost" value="1200" min="0" max="10000" step="100" />
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- Finance (for comparison) -->
+        <fieldset class="field-group">
+          <legend class="group-legend">Outright Purchase Comparison</legend>
+
+          <div class="field">
+            <label for="loanRate">Car Loan Interest Rate (if financing)</label>
+            <div class="input-wrap">
+              <input type="number" id="loanRate" value="7.5" min="0" max="30" step="0.1" />
+              <span class="input-suffix">% p.a.</span>
+            </div>
+            <span class="field-hint">Set to 0 if purchasing with cash</span>
+          </div>
+
+          <div class="field">
+            <label for="residualPct">Novated Lease Residual Value</label>
+            <div class="input-wrap">
+              <input type="number" id="residualPct" value="46.88" min="0" max="65" step="0.01" />
+              <span class="input-suffix">%</span>
+            </div>
+            <span class="field-hint">ATO minimum residuals: 1yr=65.63%, 2yr=56.25%, 3yr=46.88%, 4yr=37.50%, 5yr=28.13%</span>
+          </div>
+        </fieldset>
+
+        <button class="calc-btn" id="calcBtn" onclick="calculate()">
+          Calculate My Savings
+        </button>
+      </section>
+
+      <!-- ===== RESULTS PANEL ===== -->
+      <section class="panel results-panel" aria-label="Calculation Results" id="resultsPanel">
+
+        <div class="results-placeholder" id="resultsPlaceholder">
+          <div class="placeholder-icon">📊</div>
+          <p>Enter your details and click <strong>Calculate My Savings</strong> to see your personalised novated lease breakdown.</p>
+        </div>
+
+        <div class="results-content hidden" id="resultsContent">
+
+          <!-- Summary Cards -->
+          <div class="summary-cards" id="summaryCards"></div>
+
+          <!-- FBT Status -->
+          <div class="result-section" id="fbtStatusSection"></div>
+
+          <!-- Contribution Split -->
+          <div class="result-section">
+            <h3 class="result-section-title">Annual Contribution Breakdown</h3>
+            <div class="breakdown-table-wrap">
+              <table class="breakdown-table" id="contributionTable"></table>
+            </div>
+          </div>
+
+          <!-- Tax Calculation -->
+          <div class="result-section">
+            <h3 class="result-section-title">Tax Saving Calculation</h3>
+            <div class="breakdown-table-wrap">
+              <table class="breakdown-table" id="taxTable"></table>
+            </div>
+          </div>
+
+          <!-- 5-Year Comparison -->
+          <div class="result-section">
+            <h3 class="result-section-title">5-Year Total Cost Comparison</h3>
+            <div class="comparison-bar-wrap" id="comparisonBars"></div>
+            <div class="breakdown-table-wrap">
+              <table class="breakdown-table" id="comparisonTable"></table>
+            </div>
+          </div>
+
+          <!-- Key Assumptions -->
+          <div class="result-section assumptions-section">
+            <h3 class="result-section-title">Key Assumptions &amp; Notes</h3>
+            <ul class="assumptions-list" id="assumptionsList"></ul>
+          </div>
+
+          <p class="disclaimer">
+            This calculator provides estimates only based on 2025-26 ATO rules. Individual outcomes vary. Always consult a qualified tax adviser or novated lease provider before making financial decisions. Results do not constitute financial advice.
+          </p>
+
+        </div>
+      </section>
+
+    </div><!-- /.layout -->
+
+    <!-- HOW IT WORKS -->
+    <section class="explainer container-inner">
+      <h2>How Novated Leasing Works in Australia</h2>
+      <div class="explainer-grid">
+        <div class="explainer-card">
+          <div class="explainer-icon">💼</div>
+          <h3>Salary Sacrifice</h3>
+          <p>Your employer deducts lease payments from your <strong>pre-tax salary</strong>, reducing your taxable income and the income tax you pay each fortnight.</p>
+        </div>
+        <div class="explainer-card">
+          <div class="explainer-icon">🧾</div>
+          <h3>FBT (Fringe Benefits Tax)</h3>
+          <p>The ATO charges FBT at 47% on the taxable value of the car benefit (car cost × 20%). You can reduce this with post-tax employee contributions.</p>
+        </div>
+        <div class="explainer-card">
+          <div class="explainer-icon">⚡</div>
+          <h3>EV FBT Exemption</h3>
+          <p>From 1 July 2022, eligible electric vehicles under $89,332 (2024-25 LCT threshold) are <strong>completely exempt from FBT</strong> — the biggest novated lease tax benefit available.</p>
+        </div>
+        <div class="explainer-card">
+          <div class="explainer-icon">📦</div>
+          <h3>GST Recovery</h3>
+          <p>Your employer claims back the GST on the vehicle (1/11th of the price). This saving flows through to you — effectively a built-in discount on every car.</p>
+        </div>
+        <div class="explainer-card">
+          <div class="explainer-icon">⛽</div>
+          <h3>Running Costs Packaged</h3>
+          <p>Fuel, rego, insurance, tyres and servicing are all paid from your pre-tax salary — so you save tax on every dollar of running cost too.</p>
+        </div>
+        <div class="explainer-card">
+          <div class="explainer-icon">🔄</div>
+          <h3>Residual at End</h3>
+          <p>At lease end you can pay the ATO minimum residual to own the car, re-lease it, or hand it back. The residual reduces your annual payments during the term.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>
+        <strong>Novated Lease Calculator Australia 2025</strong> &mdash; Free, open-source, client-side only. No data is collected or stored.
+      </p>
+      <p class="footer-links">
+        <a href="https://github.com/DarnOsint/australia-novated-lease-calculator" target="_blank" rel="noopener">GitHub</a>
+        &middot;
+        <a href="https://DarnOsint.github.io/australia-novated-lease-calculator/" target="_blank" rel="noopener">Live Tool</a>
+        &middot;
+        <a href="https://www.ato.gov.au/businesses-and-organisations/hiring-and-paying-your-workers/fringe-benefits-tax/types-of-fringe-benefits/fbt-on-cars-other-vehicles-parking-and-tolls/cars" target="_blank" rel="noopener">ATO FBT Rules</a>
+      </p>
+      <p class="footer-donate">
+        💖 <strong>Donate to keep this free:</strong>
+        BTC: <code>bc1pzwa89e05x3ym25729tdduc0t77ktpe2xf24mwlw6ryamx3dz6v9q478eul</code> &nbsp;|&nbsp;
+        SOL: <code>DScse4Skd1JpW3sc7RrdMeJdZVkUpXw6X98B28Uv9Gmp</code>
+      </p>
+      <p class="footer-disclaimer">
+        Estimates only. Not financial advice. Tax rules change — verify with the ATO or a qualified adviser. MIT License &copy; 2025 DarnOsint.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Auto-calculate on load with defaults
+    document.addEventListener('DOMContentLoaded', function () {
+      // Wire up live fuel type hint
+      document.getElementById('fuelType').addEventListener('change', onFuelTypeChange);
+      document.getElementById('vehiclePrice').addEventListener('input', onFuelTypeChange);
+      document.getElementById('leaseTerm').addEventListener('change', syncResidual);
+      onFuelTypeChange();
+      calculate();
+    });
+
+    function syncResidual() {
+      const defaults = { 1: 65.63, 2: 56.25, 3: 46.88, 4: 37.50, 5: 28.13 };
+      const term = parseInt(document.getElementById('leaseTerm').value);
+      document.getElementById('residualPct').value = defaults[term].toFixed(2);
+    }
+
+    function onFuelTypeChange() {
+      const ft = document.getElementById('fuelType').value;
+      const price = parseFloat(document.getElementById('vehiclePrice').value) || 0;
+      const LCT_THRESHOLD = 89332;
+      const evNote = document.getElementById('evNote');
+      const phevNote = document.getElementById('phevNote');
+      const luxWrap = document.getElementById('luxuryWarningField');
+      const luxNote = document.getElementById('luxuryWarning');
+
+      evNote.classList.add('hidden');
+      phevNote.classList.add('hidden');
+      luxWrap.style.display = 'none';
+
+      if (ft === 'ev') {
+        if (price > LCT_THRESHOLD) {
+          luxWrap.style.display = 'block';
+        } else {
+          evNote.classList.remove('hidden');
+        }
+      } else if (ft === 'phev_exempt') {
+        phevNote.classList.remove('hidden');
+      }
+    }
+  </script>
+</body>
+</html>
